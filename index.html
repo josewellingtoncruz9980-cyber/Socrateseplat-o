@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sócrates e Platão</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #8A2BE2; /* Cor de fundo roxa */
+            color: white;
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            line-height: 1.6;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: rgba(0, 0, 0, 0.7);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            font-size: 4em;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        p {
+            font-size: 1.8em;
+            margin-top: 20px;
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            font-size: 2.8em;
+            color: #FFD700;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        h3 {
+            font-size: 2.4em;
+            color: #FFD700;
+            margin-bottom: 10px;
+        }
+
+        .bio {
+            display: flex;
+            justify-content: space-between;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .bio div {
+            flex: 1;
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .bio div p {
+            font-size: 1.6em;
+            margin-bottom: 15px;
+        }
+
+        .topics {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+        }
+
+        .topics div {
+            width: 45%;
+            margin: 10px 0;
+            padding: 15px;
+            background-color: rgba(0, 0, 0, 0.6);
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        ul li {
+            font-size: 1.6em;
+            margin: 8px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+
+        table th, table td {
+            padding: 15px;
+            border: 1px solid #fff;
+            text-align: left;
+        }
+
+        .timeline {
+            margin-top: 40px;
+            padding: 20px;
+            background-color: rgba(0, 0, 0, 0.7);
+            border-radius: 10px;
+        }
+
+        .timeline h3 {
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .timeline ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+
+        .timeline ul li {
+            font-size: 1.6em;
+            margin-bottom: 10px;
+        }
+
+        .testimonials {
+            margin-top: 40px;
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .testimonials h3 {
+            font-size: 2.4em;
+            color: #FFD700;
+        }
+
+        .testimonials p {
+            font-size: 1.6em;
+            margin-bottom: 15px;
+        }
+
+        .quiz {
+            background-color: rgba(0, 0, 0, 0.6);
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 40px;
+        }
+
+        .quiz h3 {
+            font-size: 2.4em;
+            color: #FFD700;
+        }
+
+        .quiz form {
+            font-size: 1.6em;
+        }
+
+        .quiz input[type="radio"] {
+            margin-right: 10px;
+        }
+
+        /* Media queries */
+        @media (max-width: 768px) {
+            .bio {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .topics div {
+                width: 90%;
+            }
+
+            h1 {
+                font-size: 3.5em;
+            }
+
+            h2 {
+                font-size: 2.5em;
+            }
+
+            .bio div h3 {
+                font-size: 2.2em;
+            }
+
+            p, ul li {
+                font-size: 1.4em;
+            }
+
+            .timeline ul li {
+                font-size: 1.4em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Sócrates e Platão</h1>
+        <p>Dois dos maiores filósofos da história da Grécia Antiga</p>
+    </header>
+
+    <main>
+        <!-- Sócrates Section -->
+        <section>
+            <h2>Sócrates</h2>
+            <div class="bio">
+                <div>
+                    <h3>Características</h3>
+                    <div class="topics">
+                        <div>
+                            <h3>Características</h3>
+                            <ul>
+                                <li>Sócrates usava o Método Socrático de questionamento.</li>
+                                <li>Valorizava o autoconhecimento e a reflexão pessoal.</li>
+                                <li>Acreditava que "só sei que nada sei".</li>
+                                <li>Focava na busca pela verdade e virtude.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>Sociedade Ideal</h3>
+                            <ul>
+                                <li>A sociedade ideal seria composta por pessoas virtuosas.</li>
+                                <li>Deveria priorizar o autoconhecimento e a moral.</li>
+                                <li>A busca pela sabedoria seria o maior objetivo dos cidadãos.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Principais Obras</h3>
+            <ul>
+                <li><strong>Apologia de Sócrates</strong> - Platão escreveu esse diálogo onde Sócrates se defende das acusações feitas contra ele em Atenas.</li>
+                <li><strong>Crito</strong> - Diálogo onde Sócrates discute questões sobre justiça, a lei e a obrigação de obedecer às regras da sociedade.</li>
+            </ul>
+
+            <h3>Curiosidades sobre Sócrates</h3>
+            <ul>
+                <li>Não deixou escritos; seu pensamento foi transmitido por seus discípulos.</li>
+                <li>Foi condenado à morte por "corromper a juventude" de Atenas.</li>
+                <li>Defendia o autoconhecimento como o caminho para a verdadeira sabedoria.</li>
+            </ul>
+        </section>
+
+        <!-- Platão Section -->
+        <section>
+            <h2>Platão</h2>
+            <div class="bio">
+                <div>
+                    <h3>Características</h3>
+                    <div class="topics">
+                        <div>
+                            <h3>Características</h3>
+                            <ul>
+                                <li>Desenvolveu a teoria das Ideias ou Formas.</li>
+                                <li>Acreditava que a realidade sensível era imperfeita.</li>
+                                <li>Fundou a Academia, uma das primeiras escolas de filosofia.</li>
+                                <li>Defendia a razão e o conhecimento como caminhos para a verdade.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h3>Sociedade Ideal</h3>
+                            <ul>
+                                <li>Dividia a sociedade em três classes: governantes, guardiões e produtores.</li>
+                                <li>Os governantes seriam filósofos, os mais sábios.</li>
+                                <li>Os guardiões seriam responsáveis pela defesa, e os produtores, pelas atividades econômicas.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3>Principais Obras</h3>
+            <ul>
+                <li><strong>A República</strong> - A obra mais conhecida de Platão, onde ele explora a justiça e como a sociedade ideal deve ser organizada.</li>
+                <li><strong>O Banquete</strong> - Diálogo sobre o amor, a amizade e a busca pelo bem.</li>
+                <li><strong>Fedro</strong> - Discutindo temas como o amor, a alma e a retórica.</li>
+            </ul>
+
+            <h3>Curiosidades sobre Platão</h3>
+            <ul>
+                <li>Platão foi discípulo de Sócrates e mestre de Aristóteles, formando uma linhagem de grandes filósofos da Grécia Antiga.</li>
+                <li>Ele fundou a Academia, a primeira escola de filosofia de Atenas, onde ensinou durante muitos anos.</li>
+                <li>A alegoria da caverna de Platão é uma metáfora poderosa sobre a busca pelo conhecimento e a verdade.</li>
+            </ul>
+        </section>
+
+        <!-- Linha do Tempo -->
+        <section class="timeline">
+            <h3>Linha do Tempo</h3>
+            <ul>
+                <li><strong>470 a.C.</strong> - Nascimento de Sócrates em Atenas.</li>
+                <li><strong>399 a.C.</strong> - Morte de Sócrates, condenado à morte por corromper a juventude.</li>
+                <li><strong>428 a.C.</strong> - Nascimento de Platão, discípulo de Sócrates.</li>
+                <li><strong>347 a.C.</strong> - Morte de Platão.</li>
+                <li><strong>380 a.C.</strong> - Platão escreve "A República".</li>
+            </ul>
+        </section>
+
+        <!-- Impacto na Filosofia Moderna -->
+        <section>
+            <h2>Impacto na Filosofia Moderna</h2>
+            <p>As ideias de Sócrates e Platão continuam a influenciar a filosofia até hoje:</p>
+            <ul>
+                <li>A ênfase de Sócrates no questionamento crítico e no autoconhecimento é vista na metodologia científica moderna.</li>
+                <li>A teoria das Ideias de Platão inspirou movimentos filosóficos como o idealismo e a metafísica.</li>
+                <li>A ideia de Platão sobre o governo ideal e a justiça continua sendo debatida em teorias políticas contemporâneas.</li>
+            </ul>
+        </section>
+
+        <!-- Testemunhos -->
+        <section class="testimonials">
+            <h3>O Que os Estudantes Falam?</h3>
+            <p><strong>João, estudante de filosofia:</strong> "A filosofia de Sócrates me fez questionar mais sobre minhas próprias crenças e a importância de uma vida examinada."</p>
+            <p><strong>Maria, estudante de ética:</strong> "Platão me ensinou que a busca pela verdade vai além da aparência das coisas, algo que aplico no meu dia a dia."</p>
+        </section>
+
+</body>
+</html>

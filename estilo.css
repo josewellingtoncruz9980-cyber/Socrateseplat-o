@@ -1,0 +1,121 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: url("que-forma-de-religiao.jpg") center/cover fixed;
+    color: white;
+}
+.container,
+.container2,
+.container3 {
+    background-color: rgba(0, 0, 0, 0.7);
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+header h1,
+header h2 {
+    text-align: center;
+    margin: 0.2em 0;
+}
+
+h2 {
+    border-bottom: 2px solid #A6D2F5;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+ul {
+    list-style: square;
+    padding-left: 20px;
+}
+footer {
+    text-align: center;
+    font-size: 0.9em;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.6);
+}
+iframe {
+    display: block;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    border-radius: 5px;
+}
+
+nav.menu ul {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    padding: 0;
+    margin: 10px 0;
+}
+
+nav.menu li {
+    list-style: none;
+}
+
+nav.menu a {
+    display: block;
+    padding: 8px 10px;
+    border-radius: 8px;
+    color: #fff;
+    text-decoration: none;
+    transition: background 0.3s, color 0.3s;
+}
+
+nav.menu a:hover {
+    background-color: #A6D2F5;
+    color: #001C8A;
+}
+a {
+    margin: 10px;
+    padding: 6px 12px;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+a:hover {
+    background-color: #A6D2F5;
+    color: #001C8A;
+}
+.voltar a {
+    background-color: #000;
+    display: block;
+    margin: 10px auto;
+    max-width: 120px;
+    text-align: center;
+}
+
+.voltar a:hover {
+    background-color: #A6D2F5;
+    color: #001C8A;
+}
+
+.container4 {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 8px;
+}
+
+.container4 img {
+    width: 160px;
+    border-radius: 6px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+.container4 img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+}
+
